@@ -4,7 +4,14 @@
 
 ## Gameplay video
 
-[![Watch the video on YouTube](assets/video-preview.png)](https://www.youtube.com/watch?v=YWp45v3xTBM)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=YWp45v3xTBM">
+    <picture>
+      <source type="image/webp" srcset="Assets/video-preview.webp">
+      <img src="Assets/video-preview.webp" width="800" alt="Flame &amp; Blame gameplay: extinguish a fire and rescue two cats">
+    </picture>
+  </a>
+</p>
 
 ## About the game
 
