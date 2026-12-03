@@ -4,7 +4,7 @@
 
 ## Gameplay video
 
-[Watch the gameplay video on YouTube](https://youtu.be/YWp45v3xTBM)
+[![Watch the video on YouTube](assets/video-preview.png)](https://www.youtube.com/watch?v=YWp45v3xTBM)
 
 ## About the game
 
