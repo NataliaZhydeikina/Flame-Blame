@@ -1,0 +1,42 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity crash reports and profiling data
+sysinfo.txt
+*.stackdump
+*.prof
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep Unity package and project configuration tracked
+!/[Aa]ssets/
+!/[Pp]ackages/
+!/[Pp]rojectSettings/

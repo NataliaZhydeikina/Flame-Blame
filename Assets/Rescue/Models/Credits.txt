@@ -1,0 +1,19 @@
+RescueMission scene assets
+
+Fire Captain and Hose Firefighter by vinish.dev. CC BY 4.0.
+https://vinish.dev/free-3d-models/police-and-firefighters
+https://creativecommons.org/licenses/by/4.0/
+
+Fire Engine by J-Toastie. CC BY 3.0.
+https://poly.pizza/m/P4XkeNmBLj
+https://creativecommons.org/licenses/by/3.0/
+
+Fire Hydrant by Kay Lousberg. CC0 1.0.
+https://poly.pizza/m/thffn9bO75
+
+Resident, sofa, shelf and floor lamp by Quaternius. CC0 1.0.
+https://quaternius.com/packs/animatedmen.html
+https://quaternius.com/packs/ultimatehomeinterior.html
+
+The downloaded model files are unmodified. Placement, scale and rotation are set in the scene.
+HoseNozzle, Coupling, RolledHose and WorkGloves were created for this project.
